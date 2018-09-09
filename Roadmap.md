@@ -2,3 +2,11 @@
 - [ ] Document build steps in wiki
 - [ ] Rename to Chlorium
 - [ ] Create logo & icon
+- [ ] Upload source
+- [ ] Publish apks on GitHub
+
+# Version 1 (MVP)
+- [ ] Work out how to submit to play store
+
+# beyond
+- [ ] Script end to end build process
