@@ -1,5 +1,5 @@
 # The Road to Beta 1
-- [ ] Rename repo
+- [x] Rename repo
 - [ ] Document build steps in wiki
 - [ ] Rename app in relevant bits
 - [ ] Create logo & icon
