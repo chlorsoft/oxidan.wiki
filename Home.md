@@ -1,1 +1,1 @@
-Welcome to the chlorium wiki!
+Welcome to the Oxidan browser wiki!
