@@ -1,6 +1,7 @@
 # The Road to Beta 1
+- [ ] Rename repo
 - [ ] Document build steps in wiki
-- [ ] Rename to Chlorium
+- [ ] Rename app in relevant bits
 - [ ] Create logo & icon
 - [ ] Upload source
 - [ ] Publish apks on GitHub
