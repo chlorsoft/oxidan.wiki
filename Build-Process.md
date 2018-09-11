@@ -23,3 +23,7 @@ The Brave wiki is the best resource:
     gn gen "--args=$GN_ARGS" out/oxidan
     ninja -C out/oxidan chrome_modern_public_apk
 
+## Create a patch
+    git add [files]
+    git commit -m [commit message]
+    git format-patch -o /tmp -1 [commitid]
