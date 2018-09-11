@@ -6,6 +6,12 @@
 - [ ] Upload source
 - [ ] Publish apks on GitHub
 
+## Features
+Checklist of features to implement, test and generate patches for the first beta.
+- [ ] Tracking protection
+- [ ] Disable Chrome sign on and sync
+- [ ] Disable new tab page articles
+
 # Version 1 (MVP)
 - [ ] Work out how to submit to play store
 
