@@ -11,6 +11,7 @@ Checklist of features to implement, test and generate patches for the first beta
 - [ ] Tracking protection
 - [ ] Disable Chrome sign on and sync
 - [ ] Disable new tab page articles
+- [ ] Enable Do Not Track pref by default
 
 # Version 1 (MVP)
 - [ ] Work out how to submit to play store
