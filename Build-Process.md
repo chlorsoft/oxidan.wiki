@@ -12,14 +12,14 @@ The Brave wiki is the best resource:
 [https://github.com/brave/browser-android-tabs/wiki/Get-stable-chromium](https://github.com/brave/browser-android-tabs/wiki/Get-stable-chromium)
 
 ## To be scripted
->CHROMIUM_PATH=
->OXIDAN_PATH=
->cd $CHROMIUM_PATH/src
+    CHROMIUM_PATH=
+    OXIDAN_PATH=
+    cd $CHROMIUM_PATH/src
 
->GN_ARGS="$(sed 's~ *#.*$~~' $OXIDAN_PATH/scripts/GN_ARGS | grep -v ^$ | tr '\n' ' ')"
->gn gen "--args=$GN_ARGS" out/chromium
->ninja -C out/chromium chrome_modern_public_apk
+    GN_ARGS="$(sed 's~ *#.*$~~' $OXIDAN_PATH/scripts/GN_ARGS | grep -v ^$ | tr '\n' ' ')"
+    gn gen "--args=$GN_ARGS" out/chromium
+    ninja -C out/chromium chrome_modern_public_apk
 
->gn gen "--args=$GN_ARGS" out/oxidan
->ninja -C out/oxidan chrome_modern_public_apk
+    gn gen "--args=$GN_ARGS" out/oxidan
+    ninja -C out/oxidan chrome_modern_public_apk
 
