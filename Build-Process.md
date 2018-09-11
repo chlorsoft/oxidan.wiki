@@ -2,10 +2,11 @@
 This is mostly a scratch space at the moment in order to jot down notes about my build setup and the process for building Chromium and Oxidan.
 
 ## Prerequisites
-I use [Solus](https://getsol.us/) to build Oxidan. The following is a great resource for setting up your build environment:
-[https://getsol.us/articles/software/building-android/en/](https://getsol.us/articles/software/building-android/en/)
-Then you should concentrate on the official Chromium build documentation here:
+I use [Solus](https://getsol.us/) to build Oxidan. The following is a great resource for setting up your build environment:  
+[https://getsol.us/articles/software/building-android/en/](https://getsol.us/articles/software/building-android/en/)  
+Then you should concentrate on the official Chromium build documentation here:  
 https://chromium.googlesource.com/chromium/src/+/master/docs/android_build_instructions.md
 
 ## Get Stable Chromium
-The Brave wiki is the best resource: [https://github.com/brave/browser-android-tabs/wiki/Get-stable-chromium](https://github.com/brave/browser-android-tabs/wiki/Get-stable-chromium)
+The Brave wiki is the best resource:  
+[https://github.com/brave/browser-android-tabs/wiki/Get-stable-chromium](https://github.com/brave/browser-android-tabs/wiki/Get-stable-chromium)
