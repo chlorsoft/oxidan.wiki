@@ -2,15 +2,15 @@
 - [x] Rename repo
 - [ ] Document build steps in wiki
 - [ ] Rename app in relevant bits
-- [ ] Create logo & icon
+- [x] Icon
 - [ ] Upload source
 - [ ] Publish apks on GitHub
 
 ## Features
 Checklist of features to implement, test and generate patches for the first beta.
-- [ ] Tracking protection
-- [ ] Disable Chrome sign on and sync
-- [ ] Disable new tab page articles
+- [x] Tracking protection
+- [x] Disable Chrome sign on and sync
+- [x] Disable new tab page articles
 - [ ] Enable Do Not Track pref by default
 
 # Version 1 (MVP)
