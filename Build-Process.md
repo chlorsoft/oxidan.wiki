@@ -23,6 +23,8 @@ The Brave wiki is the best resource:
     gn gen "--args=$GN_ARGS" out/oxidan
     ninja -C out/oxidan chrome_modern_public_apk
 
+    sed -i -e 's/Chrome/Oxidan/g' chrome/android/java/strings/android_chrome_strings.grd
+
 ## Create a patch
     git add [files]
     git commit -m [commit message]
