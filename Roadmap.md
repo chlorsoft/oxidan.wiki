@@ -1,7 +1,7 @@
 # The Road to Beta 1
 - [x] Rename repo
 - [ ] Document build steps in wiki
-- [ ] Rename app in relevant bits
+- [x] Rename app in relevant bits
 - [x] Icon
 - [ ] Upload source
 - [ ] Publish apks on GitHub
