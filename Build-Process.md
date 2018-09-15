@@ -10,6 +10,8 @@ https://chromium.googlesource.com/chromium/src/+/master/docs/android_build_instr
 ## Get Stable Chromium
 The Brave wiki is the best resource:  
 [https://github.com/brave/browser-android-tabs/wiki/Get-stable-chromium](https://github.com/brave/browser-android-tabs/wiki/Get-stable-chromium)
+    # RETVAL 0
+    gclient sync --with_branch_heads
 
 ## To be scripted
     CHROMIUM_PATH=
@@ -21,6 +23,7 @@ The Brave wiki is the best resource:
 
     cd $CHROMIUM_PATH
 
+    # Update version name first
     GN_ARGS="$(sed 's~ *#.*$~~' $OXIDAN_PATH/scripts/GN_ARGS | grep -v ^$ | tr '\n' ' ')"
 
     # Build vanilla Chromium
