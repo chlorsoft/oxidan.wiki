@@ -14,16 +14,30 @@ The Brave wiki is the best resource:
 ## To be scripted
     CHROMIUM_PATH=
     OXIDAN_PATH=
-    cd $CHROMIUM_PATH/src
+    
+    # Build tracking filter rules
+    cd ${OXIDAN_PATH}/scripts
+    ./create_blockfile.py
+
+    cd $CHROMIUM_PATH
 
     GN_ARGS="$(sed 's~ *#.*$~~' $OXIDAN_PATH/scripts/GN_ARGS | grep -v ^$ | tr '\n' ' ')"
+
+    # Build vanilla Chromium
     gn gen "--args=$GN_ARGS" out/chromium
     ninja -C out/chromium chrome_modern_public_apk
 
+    # Apply patches
+
+    # Copy over tracking filter rules
+
+    # Build Oxidan
     gn gen "--args=$GN_ARGS" out/oxidan
     ninja -C out/oxidan chrome_modern_public_apk
 
+    # Final Rebrand
     sed -i -e 's/Chrome/Oxidan/g' chrome/android/java/strings/android_chrome_strings.grd
+    rsync -a "${OXIDAN_PATH}/scratch/build/oxidan/icons/res/ chrome/android/java/res_chromium/
 
 ## Create a patch
     git add [files]
