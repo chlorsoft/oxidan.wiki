@@ -1,9 +1,10 @@
 # The Road to Beta 1
 - [x] Rename repo
-- [ ] Document build steps in wiki
+- [x] Document build steps in wiki
 - [x] Rename app in relevant bits
 - [x] Icon
-- [ ] Upload source
+- [x] Upload everything
+- [ ] Test e2e process on new release
 - [ ] Publish apks on GitHub
 
 ## Features
@@ -11,10 +12,11 @@ Checklist of features to implement, test and generate patches for the first beta
 - [x] Tracking protection
 - [x] Disable Chrome sign on and sync
 - [x] Disable new tab page articles
-- [ ] Enable Do Not Track pref by default
+- [x] Enable Do Not Track pref by default
 
-# Version 1 (MVP)
+# MVP
 - [ ] Work out how to submit to play store
 
 # beyond
 - [ ] Script end to end build process
+- [ ] Simplify tpfilter engine
