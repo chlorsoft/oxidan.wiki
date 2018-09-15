@@ -28,8 +28,11 @@ The Brave wiki is the best resource:
     ninja -C out/chromium chrome_modern_public_apk
 
     # Apply patches
+    git am ${OXIDAN_PATH}/patches
 
-    # Copy over tracking filter rules
+    # Copy over tracking code
+    cp ${OXIDAN_PATH}/scripts/tpfilter_entries.h
+    cp ${OXIDAN_PATH}/code/tpfilter* net/url_request/
 
     # Build Oxidan
     gn gen "--args=$GN_ARGS" out/oxidan
@@ -37,7 +40,7 @@ The Brave wiki is the best resource:
 
     # Final Rebrand
     sed -i -e 's/Chrome/Oxidan/g' chrome/android/java/strings/android_chrome_strings.grd
-    rsync -a "${OXIDAN_PATH}/scratch/build/oxidan/icons/res/ chrome/android/java/res_chromium/
+    rsync -a "${OXIDAN_PATH}/icons/res/" chrome/android/java/res_chromium/
 
 ## Create a patch
     git add [files]
