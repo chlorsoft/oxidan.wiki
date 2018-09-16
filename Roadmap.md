@@ -4,8 +4,8 @@
 - [x] Rename app in relevant bits
 - [x] Icon
 - [x] Upload everything
-- [ ] Test e2e process on new release
-- [ ] Publish apks on GitHub
+- [x] Test e2e process on new release
+- [x] Publish apks on GitHub
 
 ## Features
 Checklist of features to implement, test and generate patches for the first beta.
@@ -15,8 +15,11 @@ Checklist of features to implement, test and generate patches for the first beta
 - [x] Enable Do Not Track pref by default
 
 # MVP
-- [ ] Work out how to submit to play store
+- [ ] Submit to play store
 
 # beyond
 - [ ] Script end to end build process
 - [ ] Simplify tpfilter engine
+
+# Todo
+- [ ] Automated check of Omaha proxy
