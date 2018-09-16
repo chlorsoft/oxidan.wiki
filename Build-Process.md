@@ -34,7 +34,7 @@ The Brave wiki is the best resource:
     git am ${OXIDAN_PATH}/patches/*.patch
 
     # Copy over tracking code
-    cp ${OXIDAN_PATH}/scripts/tpfilter_entries.h
+    cp ${OXIDAN_PATH}/scripts/tpfilter_entries.h net/url_request/
     cp ${OXIDAN_PATH}/code/tpfilter* net/url_request/
 
     # Build Oxidan
