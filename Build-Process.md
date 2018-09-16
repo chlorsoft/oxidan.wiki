@@ -31,7 +31,7 @@ The Brave wiki is the best resource:
     ninja -C out/chromium chrome_modern_public_apk
 
     # Apply patches
-    git am ${OXIDAN_PATH}/patches
+    git am ${OXIDAN_PATH}/patches/*.patch
 
     # Copy over tracking code
     cp ${OXIDAN_PATH}/scripts/tpfilter_entries.h
