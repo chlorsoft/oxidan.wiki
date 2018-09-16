@@ -37,13 +37,13 @@ The Brave wiki is the best resource:
     cp ${OXIDAN_PATH}/scripts/tpfilter_entries.h net/url_request/
     cp ${OXIDAN_PATH}/code/tpfilter* net/url_request/
 
-    # Build Oxidan
-    gn gen "--args=$GN_ARGS" out/oxidan
-    ninja -C out/oxidan chrome_modern_public_apk
-
     # Final Rebrand
     sed -i -e 's/Chrome/Oxidan/g' chrome/android/java/strings/android_chrome_strings.grd
     rsync -a "${OXIDAN_PATH}/icons/res/" chrome/android/java/res_chromium/
+
+    # Build Oxidan
+    gn gen "--args=$GN_ARGS" out/oxidan
+    ninja -C out/oxidan chrome_modern_public_apk
 
 ## Create a patch
     git add [files]
