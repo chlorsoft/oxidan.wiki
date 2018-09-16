@@ -39,7 +39,7 @@ The Brave wiki is the best resource:
 
     # Final Rebrand
     sed -i -e 's/Chrome/Oxidan/g' chrome/android/java/strings/android_chrome_strings.grd
-    rsync -a "${OXIDAN_PATH}/icons/res/" chrome/android/java/res_chromium/
+    rsync -a "${OXIDAN_PATH}/res/" chrome/android/java/res_chromium/
 
     # Build Oxidan
     gn gen "--args=$GN_ARGS" out/oxidan
