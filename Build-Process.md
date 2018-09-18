@@ -17,6 +17,8 @@ The Brave wiki is the best resource:
     CHROMIUM_PATH=
     OXIDAN_PATH=
     
+    # git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git    
+
     # Build tracking filter rules
     cd ${OXIDAN_PATH}/scripts
     ./create_blockfile.py
