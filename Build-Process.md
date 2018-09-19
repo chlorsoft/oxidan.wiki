@@ -14,10 +14,19 @@ The Brave wiki is the best resource:
     gclient sync --with_branch_heads
 
 ## To be scripted
-    CHROMIUM_PATH=
-    OXIDAN_PATH=
+    CHROMIUM_PATH=/scratch/build/chromium/src
+    OXIDAN_PATH=/scratch/build/oxidan
+    DEPOT_TOOLS_PATH=$HOME/git/depot_tools
     
-    # git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git    
+    export PATH="$PATH:$DEPOT_TOOLS_PATH"
+    cd DEPOT_TOOLS_PATH
+    git pull
+    # git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git  
+
+    # Get stable Chromium https://github.com/brave/browser-android-tabs/wiki/Get-stable-chromium 
+    # Update the path to use the bundled depot_tools to ensure version compatibility before the build
+    source ~/.bashrc
+    export PATH="$PATH:$CHROMIUM_PATH/third_party/depot_tools"
 
     # Build tracking filter rules
     cd ${OXIDAN_PATH}/scripts
@@ -25,8 +34,11 @@ The Brave wiki is the best resource:
 
     cd $CHROMIUM_PATH
 
-    # Update version name first
+    # IMPORTANT: UPDATE VERSION NAME in GN_ARGS
+
     GN_ARGS="$(sed 's~ *#.*$~~' $OXIDAN_PATH/scripts/GN_ARGS | grep -v ^$ | tr '\n' ' ')"
+
+    #
 
     # Build vanilla Chromium
     gn gen "--args=$GN_ARGS" out/chromium
