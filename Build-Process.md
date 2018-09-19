@@ -25,19 +25,18 @@ Scenario: The stable build is 60.0.3112.97. To find out the latest stable build,
 11. Call ninja -C out/Default chrome_public_apk to make sure it is buildable.
     
 ## To be scripted
+    # Set up environment
     CHROMIUM_PATH=/scratch/build/chromium/src
     OXIDAN_PATH=/scratch/build/oxidan
-    DEPOT_TOOLS_PATH=$HOME/git/depot_tools
-    
+    DEPOT_TOOLS_PATH=$HOME/git/depot_tools   
     export PATH="$PATH:$DEPOT_TOOLS_PATH"
-    cd DEPOT_TOOLS_PATH
+
+    # Update depot tools
+    cd $DEPOT_TOOLS_PATH
     git pull
     # git clone https://chromium.googlesource.com/chromium/tools/depot_tools.git  
 
-    # Get stable Chromium https://github.com/brave/browser-android-tabs/wiki/Get-stable-chromium 
-    # Update the path to use the bundled depot_tools to ensure version compatibility before the build
-    source ~/.bashrc
-    export PATH="$PATH:$CHROMIUM_PATH/third_party/depot_tools"
+    # Get stable Chromium https://github.com/brave/browser-android-tabs/wiki/Get-stable-chromium
 
     # Build tracking filter rules
     cd ${OXIDAN_PATH}/scripts
@@ -45,15 +44,13 @@ Scenario: The stable build is 60.0.3112.97. To find out the latest stable build,
 
     cd $CHROMIUM_PATH
 
-    # IMPORTANT: UPDATE VERSION NAME in GN_ARGS
+    # ***IMPORTANT: UPDATE VERSION NAME in GN_ARGS***
 
     GN_ARGS="$(sed 's~ *#.*$~~' $OXIDAN_PATH/scripts/GN_ARGS | grep -v ^$ | tr '\n' ' ')"
 
-    #
-
     # Build vanilla Chromium
     gn gen "--args=$GN_ARGS" out/chromium
-    ninja -C out/chromium chrome_modern_public_apk
+    autoninja -C out/chromium chrome_modern_public_apk
 
     # Apply patches
     git am ${OXIDAN_PATH}/patches/*.patch
@@ -68,7 +65,7 @@ Scenario: The stable build is 60.0.3112.97. To find out the latest stable build,
 
     # Build Oxidan
     gn gen "--args=$GN_ARGS" out/oxidan
-    ninja -C out/oxidan chrome_modern_public_apk
+    autoninja -C out/oxidan chrome_modern_public_apk
 
 ## Create a patch
     git add [files]
