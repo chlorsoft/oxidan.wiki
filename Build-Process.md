@@ -8,14 +8,22 @@ Then you should concentrate on the official Chromium build documentation here:
 https://chromium.googlesource.com/chromium/src/+/master/docs/android_build_instructions.md
 
 ## Get Stable Chromium
-The Brave wiki is the best resource:  
+The Brave wiki is the best resource - these steps have been adapted from there:  
 [https://github.com/brave/browser-android-tabs/wiki/Get-stable-chromium](https://github.com/brave/browser-android-tabs/wiki/Get-stable-chromium)
-    
-    RETVAL 0
-    gclient sync --with_branch_heads
-    
 
+Scenario: The stable build is 60.0.3112.97. To find out the latest stable build, just visit omahaproxy.
 
+1. Create chromium folder.
+2. Go inside chromium folder.
+3. Call fetch --nohooks android.
+4. Go inside chromium/src folder.
+5. Call git fetch origin 60.0.3112.97.
+6. Call git checkout -b my_stable_branch FETCH_HEAD.
+7. Call gclient sync --with_branch_heads.
+9. Call gclient runhooks.
+10. Call gn args out/Default.
+11. Call ninja -C out/Default chrome_public_apk to make sure it is buildable.
+    
 ## To be scripted
     CHROMIUM_PATH=/scratch/build/chromium/src
     OXIDAN_PATH=/scratch/build/oxidan
