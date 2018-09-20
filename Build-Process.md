@@ -23,6 +23,13 @@ Scenario: The stable build is 60.0.3112.97. To find out the latest stable build,
 9. Call gclient runhooks.
 10. Call gn args out/Default.
 11. Call ninja -C out/Default chrome_public_apk to make sure it is buildable.
+
+## Get back to the "trunk"
+Source https://www.chromium.org/developers/how-tos/get-the-code/working-with-release-branches
+
+    # Make sure you are in 'src'.
+    git checkout -f master
+    gclient sync
     
 ## To be scripted
     # Set up environment
